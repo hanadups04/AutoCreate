@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  @apply bg-bg text-text font-sans antialiased;
+  color-scheme: dark;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-line rounded-full border-2 border-solid border-transparent bg-clip-padding;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+select option {
+  @apply bg-panel text-text;
+}

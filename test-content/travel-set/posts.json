@@ -1,0 +1,5 @@
+[
+  { "id": "post-01", "text": "QA travel sample: beach", "media": ["media/beach.jpg"] },
+  { "id": "post-02", "text": "QA travel sample: city", "media": ["media/city.jpg"] },
+  { "id": "post-03", "text": "QA travel sample: clip", "media": ["media/clip.mp4"] }
+]

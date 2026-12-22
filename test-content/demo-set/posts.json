@@ -1,0 +1,8 @@
+[
+  { "id": "post-01", "text": "QA sample post #1", "media": [] },
+  { "id": "post-02", "text": "QA sample post #2", "media": [] },
+  { "id": "post-03", "text": "QA sample post #3", "media": [] },
+  { "id": "post-04", "text": "QA sample post #4", "media": [] },
+  { "id": "post-05", "text": "QA sample post #5", "media": [] },
+  { "id": "post-06", "text": "QA sample post #6", "media": [] }
+]
